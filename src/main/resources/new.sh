@@ -1,0 +1,1 @@
+git add .git reset --soft HEAD~2
